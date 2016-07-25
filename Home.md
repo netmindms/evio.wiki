@@ -49,5 +49,12 @@ task.start(); // start event task
 task.join(); // waiting task stopped.
 ```
 
+How to
+------
+1. First, make a subclass of EvTask.
+2. Override OnMsgProc()
+3. In EVM_INIT msg case, implement your codes and make instances of EdEvent objects.
+4. In EVM_CLOSEmsg case, implement closing process(ex, releasing resources)
+5. start task.(call start() method of EvTask)
 
 
